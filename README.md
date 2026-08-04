@@ -11,8 +11,8 @@ Frontend Engineer.
 ### Tools
 ![Tools](https://go-skill-icons.vercel.app/api/icons?i=arc,zen,vscode,cursor,apple&perline=8&theme=dark)
 
-### AI Helpers
-![AI Helpers](https://go-skill-icons.vercel.app/api/icons?i=claude,gemini,chatgpt,deepseek&perline=8&theme=dark)
+### AI Assistants
+![AI Assistants](https://go-skill-icons.vercel.app/api/icons?i=chatgpt,deepseek&perline=8&theme=dark)
 
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=arichyx&theme=algolia&layout=donut)](https://github.com/arichyx?tab=repositories)
 
