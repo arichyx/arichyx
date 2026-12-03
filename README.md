@@ -6,13 +6,13 @@ Frontend Engineer.
 ![Programing Languages](https://go-skill-icons.vercel.app/api/icons?i=rust,ts,js&perline=8&theme=dark)
 
 ### Libraries & Runtimes
-![Libraries & Runtimes](https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,tauri,bun,nodejs,pnpm&perline=8&theme=dark)
+![Libraries & Runtimes](https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,tauri,bun,nodejs,pnpm,trpc&perline=8&theme=dark)
 
 ### Tools
-![Tools](https://go-skill-icons.vercel.app/api/icons?i=arc,zen,vscode,cursor,apple&perline=8&theme=dark)
+![Tools](https://go-skill-icons.vercel.app/api/icons?i=zen,vscode,cursor,zed,apple,warp&perline=8&theme=dark)
 
 ### AI Assistants
-![AI Assistants](https://go-skill-icons.vercel.app/api/icons?i=chatgpt,deepseek&perline=8&theme=dark)
+![AI Assistants](https://go-skill-icons.vercel.app/api/icons?i=chatgpt,codex&perline=8&theme=dark)
 
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=arichyx&theme=algolia&layout=donut)](https://github.com/arichyx?tab=repositories)
 
