@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-Frontend Engineer.
+Fullstack Engineer.
 
 ### Programming Languages
 ![Programing Languages](https://go-skill-icons.vercel.app/api/icons?i=rust,ts,js&perline=8&theme=dark)
